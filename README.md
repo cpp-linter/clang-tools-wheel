@@ -3,6 +3,18 @@
 [![release](https://img.shields.io/github/v/release/cpp-linter/clang-tools-wheel?label=release&labelColor=454a63&color=007ec6)](https://github.com/cpp-linter/clang-tools-wheel/releases)
 [![part of cpp-linter](https://img.shields.io/badge/part%20of-cpp--linter-ffc20a?labelColor=454a63)](https://cpp-linter.github.io/)
 
+> [!IMPORTANT]
+> This repository is archived and gets no new releases. Install the same wheels from PyPI instead:
+>
+> ```bash
+> pip install clang-format clang-tidy
+> ```
+>
+> They are built by [ssciwr](https://github.com/ssciwr), the project these releases were built
+> from. For the cpp-linter static binaries of LLVM 12–23, use `pip install clang-tools`
+> ([clang-tools-pip](https://github.com/cpp-linter/clang-tools-pip)). The other tools cpp-linter
+> packages are listed on the [Packages](https://cpp-linter.github.io/packages/) page.
+
 Python wheels of `clang-format` and `clang-tidy`, built from the [ssciwr](https://github.com/ssciwr) projects and published as GitHub releases.
 
 [Website](https://cpp-linter.github.io/) ·
